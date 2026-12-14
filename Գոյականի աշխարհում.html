@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+<meta charset="utf-8">
+<title>Գոյականի աշխարհում</title>
+<meta name="claude:search" content="Հայերեն ուսուցողական հավելված 7-րդ դասարանի համար՝ գոյականի թեմայով։ Կարդում ես նյութը, խաղում վարժություններ և լուծում գաղտնի նախադասության խաղը։ Տեսքը նման է գունավոր դպրոցական տետրի։ Նման է քերականության քվիզի։">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;700;800&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fffdf3;--ink:#2b2a4c;--line:#cfe3f2;--red:#e8707a;--pink:#ffd9e2;--mint:#d4f3df;--sun:#ffe9a8;--sky:#d6e9ff;--card:#fff;--ok:#2e9e5b;--bad:#d9455a;--pen:#4a5ad8}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#1f2033;--ink:#f3efe3;--line:#33405c;--red:#ff8d96;--pink:#4a2f3c;--mint:#23483a;--sun:#4d4426;--sky:#263a5c;--card:#2a2c45;--ok:#6fdc9a;--bad:#ff8794;--pen:#9aa8ff}}
+:root[data-theme="dark"]{--bg:#1f2033;--ink:#f3efe3;--line:#33405c;--red:#ff8d96;--pink:#4a2f3c;--mint:#23483a;--sun:#4d4426;--sky:#263a5c;--card:#2a2c45;--ok:#6fdc9a;--bad:#ff8794;--pen:#9aa8ff}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;font:18px/1.7 "Noto Sans Armenian","Sylfaen",system-ui,sans-serif;color:var(--ink);background-color:var(--bg);
+background-image:linear-gradient(90deg,transparent 46px,var(--red) 46px,var(--red) 48px,transparent 48px),repeating-linear-gradient(transparent 0,transparent 31px,var(--line) 31px,var(--line) 32px);}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+main{max-width:860px;margin:0 auto;padding:12px 14px 60px 62px}
+@media(max-width:520px){main{padding-left:58px;padding-right:10px}body{font-size:17px}}
+h1,h2,h3{line-height:1.3;margin:.3em 0}
+h2{display:inline-block;background:var(--sun);padding:2px 14px;border-radius:14px 4px 16px 6px;transform:rotate(-1deg)}
+nav{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0 18px;position:sticky;top:env(safe-area-inset-top,0px);padding:6px 0;background:var(--bg);z-index:5}
+button,.btn{font:inherit;font-weight:700;color:var(--ink);cursor:pointer;border:2.5px solid var(--ink);background:var(--sky);padding:8px 16px;min-height:44px;border-radius:16px 6px 14px 8px}
+button:hover{filter:brightness(1.06)}button:focus-visible,input:focus-visible{outline:3px solid var(--pen);outline-offset:2px}
+nav button.on{background:var(--pink);transform:rotate(-1.5deg)}
+section{display:none}section.on{display:block}
+.card{background:var(--card);border:2.5px solid var(--ink);padding:12px 16px;margin:14px 0;border-radius:18px 8px 20px 6px;box-shadow:4px 5px 0 var(--line)}
+.card:nth-of-type(2n){transform:rotate(.4deg);border-radius:8px 20px 6px 18px}
+.pink{background:var(--pink)}.mint{background:var(--mint)}.sun{background:var(--sun)}
+.cover{text-align:center;padding:18px 6px}
+.cover h1{font-size:clamp(34px,9vw,56px);color:var(--pen);text-shadow:3px 3px 0 var(--sun);transform:rotate(-2deg)}
+.deco{font-size:34px;letter-spacing:8px}
+.tag{display:inline-block;background:var(--mint);border:2px dashed var(--ink);padding:0 12px;border-radius:12px;transform:rotate(1.5deg)}
+input{font:inherit;color:var(--ink);background:var(--card);border:0;border-bottom:3px dotted var(--ink);padding:6px 8px;min-height:44px;width:min(100%,260px);margin:4px 8px 4px 0}
+.tw{overflow-x:auto}table{border-collapse:collapse;width:100%;background:var(--card)}
+td,th{border:2px solid var(--ink);padding:4px 10px;text-align:left}th{background:var(--sun)}
+.q{font-size:1.15em;font-weight:700}
+.opts{display:grid;gap:10px;margin:12px 0}
+.opts button{text-align:left;background:var(--card)}
+.opts button.ok{background:var(--ok);color:#fff;border-color:var(--ok)}
+.opts button.no{background:var(--bad);color:#fff;border-color:var(--bad);text-decoration:line-through}
+.bar{height:16px;border:2.5px solid var(--ink);border-radius:10px;background:var(--card);overflow:hidden}
+.bar i{display:block;height:100%;background:repeating-linear-gradient(45deg,var(--red),var(--red) 8px,var(--sun) 8px,var(--sun) 16px);width:0;transition:width .3s}
+.fb{min-height:1.7em;font-weight:700}.fb.ok{color:var(--ok)}.fb.no{color:var(--bad)}
+.slots{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0}
+.slots span{border:2px dashed var(--ink);border-radius:10px;padding:0 8px;min-width:34px;text-align:center}
+.slots span.on{background:var(--sun);border-style:solid;animation:pop .4s}
+@keyframes pop{from{transform:scale(.6) rotate(-6deg)}to{transform:none}}
+.big{font-size:1.35em;background:var(--sun);padding:14px;border-radius:16px;border:3px solid var(--pen)}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<nav aria-label="Նավարկություն">
+<button data-t="cover" class="on">🌸 Շապիկ</button><button data-t="lesson">📖 Նյութ</button><button data-t="game">✏️ Վարժություններ</button><button data-t="secret">🔐 Գաղտնի խաղ</button>
+</nav>
+
+<section id="cover" class="on">
+<div class="cover">
+<div class="deco" aria-hidden="true">🌸📖✏️🌼</div>
+<h1>Գոյականի աշխարհում</h1>
+<p class="tag">Հայոց լեզու · 7-րդ դասարան</p>
+<p><b>Հեղինակ՝ Ալեքս Կիրակոսյան</b></p>
+<div class="card pink" style="text-align:left">
+<label>Անունս՝ <input id="nm" autocomplete="off"></label>
+<label>Դասարանս՝ <input id="cl" autocomplete="off" style="width:140px"></label>
+<p id="hi" style="margin:4px 0 0"></p>
+<p style="font-size:.85em;margin:4px 0 0">Անունը չի պահվում և ոչ մի տեղ չի ուղարկվում։</p>
+</div>
+<button id="go">Սկսենք 🚀</button>
+</div>
+</section>
+
+<section id="lesson">
+<div class="card sun"><h2>1. Ի՞նչ է գոյականը</h2>
+<p><b>Գոյականը</b> խոսքի մաս է, որը ցույց է տալիս <b>անձ, առարկա, կենդանի, երևույթ կամ հասկացություն</b>։</p>
+<div class="tw"><table><tr><th>Ցույց է տալիս</th><th>Օրինակ</th></tr>
+<tr><td>👧 անձ</td><td>աշակերտ, մայր, բժիշկ</td></tr>
+<tr><td>📕 առարկա</td><td>գիրք, սեղան, մատիտ</td></tr>
+<tr><td>🐱 կենդանի</td><td>կատու, թռչուն, ձի</td></tr>
+<tr><td>🌧️ երևույթ</td><td>անձրև, քամի, ձյուն</td></tr>
+<tr><td>💛 հասկացություն</td><td>ուրախություն, բարություն, ընկերություն</td></tr></table></div></div>
+
+<div class="card mint"><h2>2. Գոյականի հարցերը</h2>
+<div class="tw"><table><tr><th></th><th>Եզակի</th><th>Հոգնակի</th></tr>
+<tr><td>Անձ, կենդանի</td><td>ո՞վ</td><td>ովքե՞ր</td></tr>
+<tr><td>Առարկա, երևույթ, հասկացություն</td><td>ի՞նչ</td><td>ինչե՞ր</td></tr></table></div>
+<p>Օրինակ՝ <i>ո՞վ</i> է վազում՝ <b>կատուն</b>։ <i>Ի՞նչ</i> է ընկել՝ <b>գիրքը</b>։ <i>Ովքե՞ր</i> են խաղում՝ <b>երեխաները</b>։</p></div>
+
+<div class="card"><h2>3. Հատուկ և հասարակ գոյականներ</h2>
+<p><b>Հասարակ</b> գոյականը նույն տեսակի բոլոր առարկաների ընդհանուր անունն է՝ <i>քաղաք, գետ, լեռ, աշակերտ</i>։</p>
+<p><b>Հատուկ</b> գոյականը մեկ որոշակի անձի, վայրի կամ առարկայի անունն է՝ <i>Արամ, Երևան, Արաքս, Արարատ, Սևան</i>։</p>
+<p>✏️ <b>Կանոն.</b> հատուկ գոյականները գրվում են <b>մեծատառով</b>։ Օրինակ՝ <i>քաղաք</i> → <i>Գյումրի</i>։</p></div>
+
+<div class="card pink"><h2>4. Եզակի և հոգնակի թիվ</h2>
+<p><b>Եզակի</b> թիվը ցույց է տալիս մեկ առարկա, <b>հոգնակին</b>՝ մեկից ավելի։</p>
+<ul><li><b>Միավանկ</b> բառերին ավելանում է <b>-եր</b>՝ ծառ → ծառեր, գիրք → գրքեր։</li>
+<li><b>Բազմավանկ</b> բառերին ավելանում է <b>-ներ</b>՝ աշակերտ → աշակերտներ, դպրոց → դպրոցներ։</li></ul>
+<p>Ուշադրությո՛ւն․ <i>գիրք → գրքեր</i>, <i>տուն → տներ</i>։ Երբեմն բառի ձայնավորը կամ ը-ն ընկնում է։</p></div>
+
+<div class="card sun"><h2>5. Յոթ հոլովները</h2>
+<div class="tw"><table><tr><th>Հոլով</th><th>Հարց</th><th>«գիրք»</th></tr>
+<tr><td>Ուղղական</td><td>ո՞վ, ի՞նչ</td><td>գիրքը</td></tr>
+<tr><td>Սեռական</td><td>ումի՞, ինչի՞</td><td>գրքի</td></tr>
+<tr><td>Տրական</td><td>ումի՞ն, ինչի՞ն</td><td>գրքին</td></tr>
+<tr><td>Հայցական</td><td>ո՞ւմ, ի՞նչ</td><td>գիրքը</td></tr>
+<tr><td>Բացառական</td><td>ումի՞ց, ինչի՞ց</td><td>գրքից</td></tr>
+<tr><td>Գործիական</td><td>ումո՞վ, ինչո՞վ</td><td>գրքով</td></tr>
+<tr><td>Ներգոյական</td><td>ո՞ւմ մեջ, ինչո՞ւմ</td><td>գրքում</td></tr></table></div></div>
+
+<div class="card"><h2>6. Գոյականը նախադասության մեջ</h2>
+<ul><li><b>Աշակերտը</b> կարդում է <b>գիրք</b>։ — աշակերտը՝ ո՞վ (ուղղական), գիրք՝ ի՞նչ (հայցական)։</li>
+<li><b>Գրքի</b> էջերը գունավոր են։ — գրքի՝ ինչի՞ (սեռական)։</li>
+<li>Նա գրում է <b>մատիտով</b>։ — մատիտով՝ ինչո՞վ (գործիական)։</li>
+<li>Գիրքը դրված է <b>սեղանին</b>։ — սեղանին՝ ինչի՞ն (տրական)։</li></ul></div>
+
+<div class="card mint"><h2>7. Ամփոփում և հուշաթերթիկ</h2>
+<ul><li>Գոյականը պատասխանում է <b>ո՞վ, ովքե՞ր, ի՞նչ, ինչե՞ր</b> հարցերին։</li>
+<li>Հատուկ գոյականները գրվում են <b>մեծատառով</b>։</li>
+<li>Հոգնակի՝ միավանկ → <b>-եր</b>, բազմավանկ → <b>-ներ</b>։</li>
+<li>Յոթ հոլով՝ ուղղական, սեռական, տրական, հայցական, բացառական, գործիական, ներգոյական։</li>
+<li>Հոլովը որոշիր հարցով՝ ումի՞, ումի՞ն, ումի՞ց, ումո՞վ, ինչո՞ւմ։</li></ul>
+<button data-t="game">Անցնենք վարժություններին ✏️</button></div>
+</section>
+
+<section id="game"><h2>Վարժություններ</h2>
+<p>Գտիր գոյականը, խմբավորիր, տարբերիր հատուկը, կազմիր հոգնակի, որոշիր հոլովը և լրացրու բացը։</p>
+<div id="g1" class="card"></div></section>
+
+<section id="secret"><h2>Գաղտնի նախադասություն</h2>
+<p>Ամեն ճիշտ պատասխանից բացվում է գաղտնի նախադասության հաջորդ բառը։</p>
+<div id="g2" class="card"></div></section>
+</main>
+
+<script>
+(function(){
+var $=function(s){return document.querySelector(s)};
+var L=["ա","բ","գ","դ"];
+function show(t){document.querySelectorAll("section").forEach(function(s){s.classList.toggle("on",s.id===t)});
+document.querySelectorAll("nav button").forEach(function(b){b.classList.toggle("on",b.dataset.t===t)});window.scrollTo(0,0)}
+document.querySelectorAll("[data-t]").forEach(function(b){b.addEventListener("click",function(){show(b.dataset.t)})});
+function hi(){var n=$("#nm").value.trim(),c=$("#cl").value.trim();$("#hi").textContent=n?("Բարի գալուստ, "+n+(c?" ("+c+")":"")+"՛ 🌼"):""}
+$("#nm").addEventListener("input",hi);$("#cl").addEventListener("input",hi);
+$("#go").addEventListener("click",function(){show("lesson")});
+
+/* Վարժություններ: [տեսակ, հարց, տարբերակներ, ճիշտ ինդեքս, հուշում] */
+var G=[
+["Գտիր գոյականը","«Կատուն արագ վազում է»։",["Կատուն","արագ","վազում"],0,"Գոյականը պատասխանում է «ո՞վ» հարցին՝ ո՞վ է վազում։"],
+["Գտիր գոյականը","«Սիրուն ծաղիկը բացվեց»։",["Սիրուն","ծաղիկը","բացվեց"],1,"Փնտրիր «ի՞նչ» հարցին պատասխանող բառը։ «Սիրուն»-ը որակ է ցույց տալիս։"],
+["Ո՞վ, թե ի՞նչ","Ո՞ր բառը պատասխանում է «ո՞վ» հարցին։",["սեղան","ուսուցիչ","անձրև"],1,"«Ո՞վ» հարցը տրվում է անձի կամ կենդանու համար։"],
+["Ո՞վ, թե ի՞նչ","Ո՞ր բառը պատասխանում է «ի՞նչ» հարցին։",["մայրիկ","կատու","մատիտ"],2,"Մատիտը առարկա է, ուստի հարցն է՝ ի՞նչ։"],
+["Հատուկ թե հասարակ","Ո՞րն է հատուկ գոյական։",["գետ","Արաքս","լիճ"],1,"Հատուկ անունը մեկ որոշակի օբյեկտի անուն է և գրվում է մեծատառով։"],
+["Հատուկ թե հասարակ","«քաղաք» բառը ինչպիսի՞ գոյական է։",["հասարակ","հատուկ"],0,"Քաղաք շատ կա, սա ընդհանուր անուն է։ Հատուկը կլիներ՝ Երևան։"],
+["Հոգնակի","«գիրք» բառի հոգնակին՝",["գիրքեր","գրքեր","գրքներ"],1,"Միավանկ բառին ավելանում է -եր, իսկ ը-ն ընկնում է։"],
+["Հոգնակի","«դպրոց» բառի հոգնակին՝",["դպրոցեր","դպրոցներ"],1,"Բազմավանկ բառին ավելանում է -ներ։"],
+["Հոլով","«գրքի էջերը» արտահայտության մեջ «գրքի» բառը ո՞ր հոլովում է։",["սեռական","տրական","բացառական"],0,"Հարցը՝ ինչի՞ էջերը։ Սա սեռականի հարցն է։"],
+["Հոլով","«սեղանից» բառը ո՞ր հոլովում է։",["տրական","բացառական","գործիական"],1,"Հարցը՝ ինչի՞ց։"],
+["Հոլով","«մատիտով» բառը ո՞ր հոլովում է։",["գործիական","ներգոյական","սեռական"],0,"Հարցը՝ ինչո՞վ։"],
+["Լրացրու բացը","«Գարնանը ____ բացվեցին»։",["ծաղիկները","գեղեցիկ","արագ"],0,"Բացը պետք է լրացնի գոյական, որը պատասխանում է «ինչե՞ր» հարցին։"],
+["Լրացրու բացը","«Երեխաները խաղում են ____»։",["ուրախ","բակում","արագ"],1,"Պետք է գոյական՝ «որտե՞ղ, ինչո՞ւմ» հարցով։"]
+];
+
+/* Գաղտնի խաղ */
+var W="Մեր գեղեցիկ հայոց լեզուն հարուստ է բառերով, որոնք օգնում են մարդկանց արտահայտել իրենց մտքերը, պատմել հետաքրքիր պատմություններ, նկարագրել շրջապատող աշխարհը և ավելի լավ հասկանալ միմյանց ամեն օր ու ամենուրեք ազատորեն".replace(/,/g,"").split(" ");
+var S=[
+["Ո՞ր բառն է ցույց տալիս պատկանելություն։",["Նրանք","Մեր","Դուք","Ես"],1],
+["Ո՞ր բառն է բնութագրում առարկան։",["Արագ","Գեղեցիկ","Գրել","Տուն"],1],
+["Ինչպե՞ս է կոչվում Հայաստանի լեզուն։",["Ռուս","Հայոց","Անգլերեն","Ֆրանսերեն"],1],
+["Ո՞ր բառն է նախադասության մեջ նշանակում լեզուն։",["Լեզուն","Գիրքը","Տունը","Դպրոցը"],0],
+["Ո՞ր բառն է նշանակում շատ բան ունեցող։",["Աղքատ","Դատարկ","Հարուստ","Փոքր"],2],
+["Ո՞ր բառն է կապում ենթական ստորոգյալի հետ։",["Եվ","Է","Բայց","Կամ"],1],
+["Ի՞նչ ենք օգտագործում խոսելիս և գրելիս։",["Նկարներ","Բառերով","Խաղերով","Ձայներով"],1],
+["Ո՞ր բառն է օգտագործվում մարդկանց փոխարեն՝ հարաբերական դերանունով։",["Որոնք","Ով","Ինչ","Որտեղ"],0],
+["Ո՞ր բառն է նշանակում աջակցել։",["Խանգարում","Օգնում","Մոռանում","Վնասում"],1],
+["Ո՞ր բառն է կապվում «օգնում» բառի հետ՝ հոգնակի ենթակայի համար։",["Են","Է","Ես","Դու"],0],
+["Ո՞ր բառն է նշանակում մարդկային հասարակության անդամներ։",["Ծառերին","Մարդկանց","Քարերին","Տներին"],1],
+["Ո՞ր բառն է նշանակում մտքերը բառերով ներկայացնել։",["Լռել","Մոռանալ","Արտահայտել","Թաքցնել"],2],
+["Ո՞ր բառն է ցույց տալիս պատկանելություն։",["Իրենց","Մեզ","Նրանցից","Ձեզ"],0],
+["Ո՞ր բառն է նշանակում մարդու մտածածը։",["Ձայները","Մտքերը","Գույները","Նկարները"],1],
+["Ո՞ր բառն է նշանակում պատմություն ներկայացնել։",["Պատմել","Նկարել","Լռել","Վազել"],0],
+["Ո՞ր բառն է բնութագրում հետաքրքրություն առաջացնող բանը։",["Անհետաքրքիր","Հետաքրքիր","Ձանձրալի","Սովորական"],1],
+["Ո՞ր բառն է նշանակում պատմվածքներ։",["Պատմություններ","Նկարներ","Թվեր","Ձայներ"],0],
+["Ո՞ր բառն է նշանակում որևէ բան բառերով ներկայացնել։",["Թաքցնել","Նկարագրել","Մոռանալ","Ջնջել"],1],
+["Ո՞ր բառն է նշանակում մեզ շրջապատող։",["Հեռավոր","Անծանոթ","Շրջապատող","Անհայտ"],2],
+["Ո՞ր բառն է նշանակում մեր մոլորակի ամբողջ տարածքը։",["Աշխարհը","Սենյակը","Դպրոցը","Բակը"],0],
+["Ո՞ր շաղկապն է ավելացնում և միավորում նույնանման անդամներ։",["Բայց","Եվ","Որովհետև","Եթե"],1],
+["Ո՞ր բառն է նշանակում ավելի մեծ չափով։",["Քիչ","Պակաս","Ավելի","Նվազ"],2],
+["Ո՞ր բառն է հակառակ «վատ» բառին։",["Վատ","Լավ","Վատթար","Վնասակար"],1],
+["Ո՞ր բառն է նշանակում ըմբռնել։",["Մոռանալ","Հասկանալ","Շփոթել","Անտեսել"],1],
+["Ո՞ր բառն է նշանակում իրար։",["Միմյանց","Ինձ","Քեզ","Նրան"],0],
+["Ո՞ր բառն է նշանակում յուրաքանչյուր։",["Ոչ մի","Միայն","Ամեն","Ոչ ոք"],2],
+["Ո՞ր բառն է նշանակում 24 ժամ տևող ժամանակահատված։",["Տարի","Օր","Ամիս","Ժամ"],1],
+["Ո՞ր բառն է շաղկապ։",["Ու","Տուն","Գիրք","Ծառ"],0],
+["Ո՞ր բառն է նշանակում բոլոր տեղերում։",["Ոչ մի տեղ","Այստեղ","Ամենուրեք","Հեռու"],2],
+["Ո՞ր բառն է նշանակում առանց կաշկանդվելու։",["Դանդաղ","Լուռ","Ազատորեն","Վախով"],2]
+];
+S.forEach(function(s,i){if(s[1][s[2]].toLowerCase()!==W[i].toLowerCase())console.warn("Անհամապատասխանություն",i+1)});
+
+function quiz(root,items,secret){
+var i,score,tries,done;
+function start(){i=0;score=0;tries=0;done=false;draw()}
+function draw(){
+var n=items.length;
+if(i>=n){fin();return}
+var it=secret?items[i]:{q:items[i][1],o:items[i][2],a:items[i][3],h:items[i][4],t:items[i][0]};
+if(secret)it={q:items[i][0],o:items[i][1],a:items[i][2],t:"Հարց "+(i+1)};
+var h='<div class="bar" role="progressbar" aria-valuemin="0" aria-valuemax="'+n+'" aria-valuenow="'+i+'"><i style="width:'+(i/n*100)+'%"></i></div>';
+h+='<p><span class="tag">'+it.t+'</span> &nbsp; '+(i+1)+' / '+n+' · ⭐ '+score+'</p>';
+if(secret){h+='<div class="slots" aria-label="Գաղտնի նախադասություն">';W.forEach(function(w,k){h+='<span class="'+(k<i?"on":"")+'">'+(k<i?w:"?")+'</span>'});h+='</div>'}
+h+='<p class="q">'+it.q+'</p><div class="opts">';
+it.o.forEach(function(o,k){h+='<button data-k="'+k+'">'+L[k]+') '+o+'</button>'});
+h+='</div><p class="fb" aria-live="polite"></p><button class="nx" hidden>Հաջորդը ➜</button>';
+root.innerHTML=h;
+var fb=root.querySelector(".fb"),nx=root.querySelector(".nx"),first=true;
+root.querySelectorAll(".opts button").forEach(function(b){b.addEventListener("click",function(){
+var k=+b.dataset.k;
+if(k===it.a){b.classList.add("ok");if(first)score++;
+root.querySelectorAll(".opts button").forEach(function(x){x.disabled=true});
+fb.className="fb ok";fb.textContent=secret?("✅ Ճիշտ է։ Բացվեց բառը՝ «"+W[i]+"»"):"✅ Ճիշտ է, կեցցե՛ս։";
+nx.hidden=false;nx.focus();
+}else{b.classList.add("no");b.disabled=true;
+if(secret){first=false;fb.className="fb no";fb.textContent="❌ Սխալ է, փորձիր նորից։"}
+else{first=false;root.querySelectorAll(".opts button").forEach(function(x){x.disabled=true;if(+x.dataset.k===it.a)x.classList.add("ok")});
+fb.className="fb no";fb.textContent="❌ Սխալ է։ Հուշում՝ "+it.h;nx.hidden=false;nx.focus()}}
+})});
+nx.addEventListener("click",function(){i++;draw()});
+}
+function fin(){
+var n=items.length,p=Math.round(score/n*100),msg=p>=85?"Հրաշալի՛ է, դու գոյականի իսկական վարպետ ես։ 🏆":p>=60?"Լավ է, դեռ մի փոքր կրկնիր և կստացվի։ 🌼":"Կրկնիր նյութը և նորից փորձիր։ 💪";
+var h='<h3>🎉 Արդյունք</h3><div class="bar"><i style="width:100%"></i></div><p class="q">Միավորներ՝ '+score+' / '+n+' ('+p+'%)</p><p>'+msg+'</p>';
+if(secret)h+='<p>Գաղտնի նախադասությունը՝</p><p class="big">«'+"Մեր գեղեցիկ հայոց լեզուն հարուստ է բառերով, որոնք օգնում են մարդկանց արտահայտել իրենց մտքերը, պատմել հետաքրքիր պատմություններ, նկարագրել շրջապատող աշխարհը և ավելի լավ հասկանալ միմյանց ամեն օր ու ամենուրեք ազատորեն"+'»։</p>';
+h+='<button class="rp">🔄 Կրկին խաղալ</button>';
+root.innerHTML=h;root.querySelector(".rp").addEventListener("click",start);
+}
+start();
+}
+quiz($("#g1"),G,false);
+quiz($("#g2"),S,true);
+})();
+</script>
+</body>
+</html>
